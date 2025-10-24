@@ -1,0 +1,16 @@
+{
+  "name": "guardian-escolar",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:server": "pnpm --filter server install",
+    "install:web": "pnpm --filter web install",
+    "install:all": "pnpm install:server && pnpm install:web",
+    "dev:server": "pnpm --filter server run dev",
+    "dev:web": "pnpm --filter web run dev",
+    "dev": "pnpm dev:server & pnpm dev:web"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
